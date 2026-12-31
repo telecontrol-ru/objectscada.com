@@ -77,12 +77,21 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line)}
 footer .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
 footer span{margin-right:auto}
 
+.lead{font-size:18px;color:var(--mut);max-width:60ch}
+.files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-top:32px}
+.files div{border-top:1px solid var(--ink);padding-top:14px}
+.files .go{margin:14px 0}
+.files p{color:var(--mut)}
+.sum{font-size:13.5px;margin-top:10px}
+.sum code{overflow-wrap:anywhere}
+.others p{color:var(--mut)}
+
 @media(max-width:1080px){.obj .w{grid-template-columns:minmax(0,1fr) 230px}.tree{display:none}}
 @media(max-width:760px){
-.hero .top,.shots,.facts,.repo,.roles li,.obj .w{grid-template-columns:minmax(0,1fr)}
+.hero .top,.shots,.facts,.files,.repo,.roles li,.obj .w{grid-template-columns:minmax(0,1fr)}
 .logo{margin-right:auto}
 header nav{margin:0 auto 0 0;gap:18px;order:3}
-header .lang{order:4}
+header .lang{order:4;padding:0}
 header .w{column-gap:12px}
 header .go{padding:0 13px}
 header nav a:last-child{display:none}
